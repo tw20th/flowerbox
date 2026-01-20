@@ -1,0 +1,38 @@
+{
+  "name": "subscope",
+  "private": true,
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "format": "prettier -w .",
+    "emu": "firebase emulators:start --only functions,firestore,ui --project flowerbox-a5f0a"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.18",
+    "@tw20th/content-engine": "^0.0.18",
+    "@tw20th/strategy-openai-basic": "^0.0.18",
+    "@tw20th/strategy-quiet-rewrite": "^0.0.18",
+    "@tw20th/strategy-quiet-spread": "^0.0.18",
+    "@tw20th/strategy-rewrite-basic": "^0.0.18",
+    "@tw20th/strategy-seo-basic": "^0.0.18",
+    "postcss": "^8.5.6",
+    "prettier": "^3.7.4",
+    "prettier-plugin-tailwindcss": "^0.7.2",
+    "tailwindcss": "^4.1.18",
+    "turbo": "^2.7.3"
+  },
+  "pnpm": {
+    "overrides": {
+      "firebase-admin": "12.7.0"
+    },
+    "onlyBuiltDependencies": [
+      "esbuild",
+      "sharp",
+      "protobufjs",
+      "unrs-resolver",
+      "@firebase/util"
+    ]
+  }
+}
